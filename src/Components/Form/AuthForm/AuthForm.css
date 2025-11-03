@@ -1,0 +1,12 @@
+.auth-form-container {
+    background-color: var(--light-cream);
+    max-width: 450px;
+    flex-grow: 1;
+    box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+    padding: 2.5rem;
+    -webkit-border-radius: var(--border-radius);
+    -moz-border-radius: var(--border-radius);
+    -ms-border-radius: var(--border-radius);
+    -o-border-radius: var(--border-radius);
+}

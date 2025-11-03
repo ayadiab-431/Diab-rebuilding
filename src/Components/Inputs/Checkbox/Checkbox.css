@@ -1,0 +1,6 @@
+.checkbox-inp {
+    color: var(--coffee);
+}
+.checkbox-inp input[type='checkbox'] {
+    accent-color: var(--dark-coffee);
+}

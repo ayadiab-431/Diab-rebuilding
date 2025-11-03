@@ -1,0 +1,307 @@
+{
+    "validation_error_status_code_422": [
+        {
+            "message": "حقل اسم المستخدم أو البريد الالكتروني مطلوب.",
+            "errors": {
+                "input": [
+                    "حقل اسم المستخدم أو البريد الالكتروني مطلوب."
+                ],
+                "new_password": [
+                    "حقل كلمة المرور الجديدة مطلوب."
+                ]
+            }
+        }
+    ],
+    "any_other_errors_like_with_difference_in_status_code": [
+        {
+            "message": "طريقة الطلب غير مسموح بها."
+        }
+    ],
+    "login": [
+        {
+            "message": "تم تسجيل الدخول بنجاح!",
+            "data": {
+                "user": {
+                    "id": 1,
+                    "name": "Admin",
+                    "username": "ayadiab123",
+                    "email": "areejelghrazzz@gmail.com",
+                    "created_at": "2025-10-24 13:18:51",
+                    "updated_at": "2025-10-24 13:18:51"
+                },
+                "access_token": "13|YxYsfXwO60kr6eM8yEWHmUwHBooocu2Yvtg2hhIF0dc79f7c",
+                "remember_token": "14|MD8S4jEdAga26GngsYTeAxLvLlC4njkGotX0jA8Oa693b793"
+            }
+        }
+    ],
+    "logout": [
+        {
+            "message": "تم تسجيل الخروج بنجاح!",
+            "data": []
+        }
+    ],
+    "forget_password": [
+        {
+            "message": "تم إرسال رمز التحقق (OTP) إلى بريدك الإلكتروني.",
+            "data": []
+        }
+    ],
+    "refresh_token": [
+        {
+            "message": "تم إنشاء رمز الدخول بنجاح!",
+            "data": {
+                "access_token": "15|D73GP9oSVcQwitlS794zvLARD3JHanOhTncUt5E5209c54f4",
+                "remember_token": "16|pidKneJhXW91F90yX3RB0JMrkvbsweXupRZhzeyFbd470a0a"
+            }
+        }
+    ],
+    "reset_password": [
+        {
+            "message": "تم إعادة تعيين كلمة المرور بنجاح!",
+            "data": []
+        }
+    ],
+    "resend_otp": [
+        {
+            "message": "تم إرسال رمز التحقق (OTP) إلى بريدك الإلكتروني.",
+            "data": []
+        }
+    ],
+    "verify_otp": [
+        {
+            "message": "تم التحقق من الرمز بنجاح!",
+            "data": []
+        }
+    ],
+    "show": [
+        {
+            "message": "تم جلب رقم الهاتف بنجاح!",
+            "data": {
+                "phone_number": {
+                    "id": 1,
+                    "phone": "+1.212.549.3508",
+                    "type": [
+                        "whatsapp"
+                    ],
+                    "created_at": "2025-10-24 13:18:53",
+                    "updated_at": "2025-10-24 13:18:53"
+                }
+            }
+        }
+    ],
+    "update_data": [
+        {
+            "message": "تم تحديث بيانات الملف الشخصي بنجاح!",
+            "data": {
+                "user": {
+                    "id": 1,
+                    "name": "Reeja 😭.",
+                    "username": "ayadiab123",
+                    "email": "areejelghrazzz@gmail.com",
+                    "created_at": "2025-10-24 13:18:51",
+                    "updated_at": "2025-10-25 16:22:01"
+                }
+            }
+        }
+    ],
+    "update_password": [
+        {
+            "message": "تم إعادة تعيين كلمة المرور بنجاح!",
+            "data": {
+                "user": {
+                    "id": 1,
+                    "name": "Reeja 😭.",
+                    "username": "ayadiab123",
+                    "email": "areejelghrazzz@gmail.com",
+                    "created_at": "2025-10-24 13:18:51",
+                    "updated_at": "2025-10-25 16:23:45"
+                }
+            }
+        }
+    ],
+    "destroy": [
+        {
+            "message": "تم حذف رقم الهاتف بنجاح!",
+            "data": {
+                "phone_number": {
+                    "id": 10,
+                    "phone": "820.565.3017",
+                    "type": [
+                        "phone",
+                        "whatsapp"
+                    ],
+                    "created_at": "2025-10-24 13:18:53",
+                    "updated_at": "2025-10-24 13:18:53"
+                }
+            }
+        }
+    ],
+    "127_0_0_1_8000_api_products_trashed_page_1": [
+        {
+            "url": null,
+            "label": "&laquo; السابق",
+            "active": false
+        }
+    ],
+    "show_trashed": [
+        {
+            "message": "تم جلب المنتج بنجاح!",
+            "data": {
+                "product": {
+                    "id": 14,
+                    "name": "السيدة سعاد الداوود",
+                    "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+                    "created_at": "2025-10-24 13:18:51",
+                    "updated_at": "2025-10-25 16:36:06",
+                    "images_count": 3
+                }
+            }
+        }
+    ],
+    "127_0_0_1_8000_storage_https_via_placeholder_com_640x480_png_001177_text_molestiae": [
+        {
+            "id": 12,
+            "name": "لمى مهران",
+            "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+            "created_at": "2025-10-24 13:18:51",
+            "updated_at": "2025-10-24 13:18:52",
+            "images_count": 3,
+            "before_image": null
+        }
+    ],
+    "127_0_0_1_8000_storage_https_via_placeholder_com_640x480_png_00ee55_text_minima": [
+        {
+            "id": 22,
+            "name": "نعمان مظهر",
+            "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+            "created_at": "2025-10-24 13:18:51",
+            "updated_at": "2025-10-24 13:18:52",
+            "images_count": 3,
+            "before_image": null
+        }
+    ],
+    "127_0_0_1_8000_storage_https_via_placeholder_com_640x480_png_00aabb_text_ea": [
+        {
+            "id": 6,
+            "name": "حمزة عبد الفتاح",
+            "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+            "created_at": "2025-10-24 13:18:51",
+            "updated_at": "2025-10-24 13:18:51",
+            "images_count": 3,
+            "before_image": null
+        }
+    ],
+    "127_0_0_1_8000_storage_https_via_placeholder_com_640x480_png_00ee00_text_molestias": [
+        {
+            "id": 8,
+            "name": "المهندسة أصاله عزيز",
+            "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+            "created_at": "2025-10-24 13:18:51",
+            "updated_at": "2025-10-24 13:18:52",
+            "images_count": 3,
+            "before_image": null
+        },
+        {
+            "id": 16,
+            "name": "خليل نجيب",
+            "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+            "created_at": "2025-10-24 13:18:51",
+            "updated_at": "2025-10-24 13:18:52",
+            "images_count": 3,
+            "before_image": null
+        }
+    ],
+    "127_0_0_1_8000_storage_https_via_placeholder_com_640x480_png_0088bb_text_totam": [
+        {
+            "id": 21,
+            "name": "أ.د مصطفى شافع",
+            "description": "ركنة: 4 فتيه و 1 كنبة و 1 ترابيزة",
+            "created_at": "2025-10-24 13:18:51",
+            "updated_at": "2025-10-24 13:18:52",
+            "images_count": 3,
+            "before_image": null
+        }
+    ],
+    "store": [
+        {
+            "message": "تم إنشاء رقم الهاتف بنجاح!",
+            "data": {
+                "phone_number": {
+                    "phone": "+201034493000",
+                    "type": [
+                        "phone",
+                        "whatsapp"
+                    ],
+                    "updated_at": "2025-10-25 19:31:58",
+                    "created_at": "2025-10-25 19:31:58",
+                    "id": 16
+                }
+            }
+        }
+    ],
+    "update": [
+        {
+            "message": "تم تحديث رقم الهاتف بنجاح!",
+            "data": {
+                "phone_number": {
+                    "id": 3,
+                    "phone": "+201081111122",
+                    "type": [
+                        "phone",
+                        "whatsapp"
+                    ],
+                    "created_at": "2025-10-24 13:18:53",
+                    "updated_at": "2025-10-25 19:32:25"
+                }
+            }
+        }
+    ],
+    "index": [
+        {
+            "id": 8,
+            "phone": "+1-734-240-6335",
+            "type": [
+                "phone",
+                "whatsapp"
+            ],
+            "created_at": "2025-10-24 13:18:53",
+            "updated_at": "2025-10-24 13:18:53"
+        },
+        {
+            "id": 9,
+            "phone": "+1 (646) 923-8487",
+            "type": [
+                "phone",
+                "whatsapp"
+            ],
+            "created_at": "2025-10-24 13:18:53",
+            "updated_at": "2025-10-24 13:18:53"
+        },
+        {
+            "id": 10,
+            "phone": "820.565.3017",
+            "type": [
+                "phone",
+                "whatsapp"
+            ],
+            "created_at": "2025-10-24 13:18:53",
+            "updated_at": "2025-10-24 13:18:53"
+        }
+    ],
+    "show_by_type": [
+        {
+            "message": "تم جلب رقم الهاتف بنجاح!",
+            "data": {
+                "phone_number": {
+                    "id": 2,
+                    "phone": "1-270-948-2822",
+                    "type": [
+                        "phone"
+                    ],
+                    "created_at": "2025-10-24 13:18:53",
+                    "updated_at": "2025-10-24 13:18:53"
+                }
+            }
+        }
+    ]
+}
